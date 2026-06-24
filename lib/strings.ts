@@ -1,19 +1,62 @@
 import { Language } from './types';
 
 export type StringKey =
-  | 'invoices' | 'newInvoice' | 'editInvoice' | 'settings' | 'back'
-  | 'invoiceDetails' | 'invoiceNumber' | 'date'
-  | 'billedTo' | 'customerName' | 'address' | 'city' | 'state' | 'zip'
-  | 'lineItems' | 'specialNotes' | 'subtotal' | 'total'
-  | 'previewPDF' | 'save' | 'done' | 'delete' | 'cancel' | 'addItem'
-  | 'noInvoices' | 'noInvoicesSubtitle' | 'noCustomer'
-  | 'company' | 'contact' | 'defaultNotes' | 'name' | 'ownerName'
-  | 'phone' | 'email' | 'instagram' | 'language' | 'english' | 'spanish'
-  | 'invoiceHeading' | 'invoiceNumberLabel' | 'dateLabel' | 'billedToLabel'
-  | 'activityCol' | 'descriptionCol' | 'qtyCol' | 'amountCol'
-  | 'specialNotesLabel' | 'subtotalLabel' | 'totalLabel'
-  | 'chequesNote' | 'thankYou' | 'enquiries'
-  | 'shareDownload' | 'generating' | 'activityPlaceholder' | 'descPlaceholder';
+  | 'invoices'
+  | 'newInvoice'
+  | 'editInvoice'
+  | 'settings'
+  | 'back'
+  | 'invoiceDetails'
+  | 'invoiceNumber'
+  | 'date'
+  | 'billedTo'
+  | 'customerName'
+  | 'address'
+  | 'city'
+  | 'state'
+  | 'zip'
+  | 'lineItems'
+  | 'specialNotes'
+  | 'subtotal'
+  | 'total'
+  | 'previewPDF'
+  | 'save'
+  | 'done'
+  | 'delete'
+  | 'cancel'
+  | 'addItem'
+  | 'noInvoices'
+  | 'noInvoicesSubtitle'
+  | 'noCustomer'
+  | 'company'
+  | 'contact'
+  | 'defaultNotes'
+  | 'name'
+  | 'ownerName'
+  | 'phone'
+  | 'email'
+  | 'instagram'
+  | 'language'
+  | 'english'
+  | 'spanish'
+  | 'invoiceHeading'
+  | 'invoiceNumberLabel'
+  | 'dateLabel'
+  | 'billedToLabel'
+  | 'activityCol'
+  | 'descriptionCol'
+  | 'qtyCol'
+  | 'amountCol'
+  | 'specialNotesLabel'
+  | 'subtotalLabel'
+  | 'totalLabel'
+  | 'chequesNote'
+  | 'thankYou'
+  | 'enquiries'
+  | 'shareDownload'
+  | 'generating'
+  | 'activityPlaceholder'
+  | 'descPlaceholder';
 
 const en: Record<StringKey, string> = {
   invoices: 'Invoices',
@@ -67,7 +110,8 @@ const en: Record<StringKey, string> = {
   totalLabel: 'TOTAL',
   chequesNote: 'Make all cheques payable to',
   thankYou: 'Thank you for your business!',
-  enquiries: 'Should you have any enquiries concerning this invoice, please contact us.',
+  enquiries:
+    'Should you have any enquiries concerning this invoice, please contact us.',
   shareDownload: 'Share / Download',
   generating: 'Generating PDF…',
   activityPlaceholder: 'e.g. Stamp Concrete',
@@ -75,7 +119,7 @@ const en: Record<StringKey, string> = {
 };
 
 const es: Record<StringKey, string> = {
-  invoices: 'Facturas',
+  invoices: 'Invoice',
   newInvoice: 'Nueva Factura',
   editInvoice: 'Editar Factura',
   settings: 'Configuración',
@@ -99,7 +143,7 @@ const es: Record<StringKey, string> = {
   delete: 'Eliminar',
   cancel: 'Cancelar',
   addItem: 'Agregar Servicio',
-  noInvoices: 'Sin Facturas',
+  noInvoices: 'Sin Invoices',
   noInvoicesSubtitle: 'Toca + para crear tu primera factura',
   noCustomer: 'Sin cliente',
   company: 'Empresa',
